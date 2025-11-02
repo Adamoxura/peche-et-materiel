@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pêche Passion - Matériels de Pêche</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://via.placeholder.com/1920x1080?text=Fond+Peche+Eau+Nature'); /* Remplace par une vraie image de pêche */
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: #333;
+        }
+        .overlay {
+            background-color: rgba(243, 243, 243, 0.9); /* Overlay pour rendre le texte lisible */
+            min-height: 100vh;
+        }
+        header {
+            background-color: rgba(0, 121, 107, 0.9);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .product-item {
+            background-color: beige;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 10px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+        }
+        .product-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .product-item h3 {
+            margin: 10px 0;
+        }
+        .product-item p {
+            color: #666;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            background-color: #00796b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .contact-info {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .contact-info p {
+            margin: 5px 0;
+        }
+        .contact-info a {
+            color: #00796b;
+            text-decoration: none;
+        }
+        footer {
+            background-color: rgba(51, 51, 51, 0.9);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <header>
+            <h1>Pêche Passion</h1>
+            <p>Votre spécialiste en cannes à pêche et matériels de pêche !</p>
+        </header>
+
+        <section id="products">
+            <h2>Nos Produits</h2>
+            <div class="products">
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/250x150?text=Cannes+a+Peche" alt="Cannes à Pêche">
+                    <h3>Cannes à Pêche</h3>
+                    <p>Modèles variés pour débutants et experts. À partir de xxxx MAD.</p>
+                </div>
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/250x150?text=Moulinets" alt="Moulinets">
+                    <h3>Moulinets</h3>
+                    <p>Moulinets résistants et précis. À partir de XXXXX MAD.</p>
+                </div>
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/250x150?text=Appats" alt="Appâts">
+                    <h3>Appâts et Leurres</h3>
+                    <p>Tout pour attirer le poisson. À partir de XXX MAD.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>À Propos</h2>
+            <p>Chez Pêche Passion, nous proposons une large gamme de matériels de pêche de qualité. Que vous soyez débutant ou passionné, trouvez tout ce dont vous avez besoin pour vos sorties en mer ou en rivière. Livraison rapide et conseils personnalisés !</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            <div class="contact-info">
+                <p><strong>Téléphone :</strong> <a href="tel:+212 0000000000">xxxxxxx</a></p>
+                <p><strong>Email :</strong> <a href="mailto:contact@xxxxxx.com">contact@xxxxxxxx.com</a></p>
+                <p><strong>Adresse :</strong> 123 rue xxxx , xxxxx ,xxxxxxx</p>
+                <p><strong>Réseaux sociaux :</strong> <a href="https://facebook.com/xxxxxxxx" target="_blank">Facebook</a> | <a href="https://instagram.com/xxxxxxx" target="_blank">Instagram</a></p>
+            </div>
+            <form action="#" method="post">
+                <input type="text" name="name" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <textarea name="message" placeholder="Votre message ou demande de devis" rows="5" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2023 Pêche Passion. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Script simple pour afficher une alerte sur envoi du formulaire
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci pour votre message ! Nous vous répondrons bientôt.');
+        });
+    </script>
+</body>
+</html>
